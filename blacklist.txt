@@ -332,3 +332,8 @@
 ## Search Hijackers
 
 /^([a-z0-9-]+\.)*(ezcybersearch|findbetterresults)\.com$/
+
+## Phishing
+
+/^euploading\.com$/
+/^app.lhr\.life$/
